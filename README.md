@@ -1,4 +1,4 @@
-# prebill
+# jisyo
 
 ソースコードをsyntax highlightつきでSVGにして返すserverless function
 
