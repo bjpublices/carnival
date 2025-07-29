@@ -1,4 +1,4 @@
-# jisyo
+# Dulcets
 
 ソースコードをsyntax highlightつきでSVGにして返すserverless function
 
