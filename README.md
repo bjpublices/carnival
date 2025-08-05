@@ -1,4 +1,4 @@
-# Dulcets
+# snifflese
 
 ソースコードをsyntax highlightつきでSVGにして返すserverless function
 
