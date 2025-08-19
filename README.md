@@ -1,4 +1,4 @@
-# snifflese
+# carnival
 
 ソースコードをsyntax highlightつきでSVGにして返すserverless function
 
